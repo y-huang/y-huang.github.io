@@ -1,0 +1,23 @@
+title: Candice Huang
+description: Systems thinking, AI infrastructure, and engineering.
+url: "https://y-huang.github.io"
+baseurl: ""
+
+theme: minima
+
+author:
+  name: Candice Huang
+
+header_pages:
+  - about.md
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
